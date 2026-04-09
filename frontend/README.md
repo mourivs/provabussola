@@ -1,73 +1,12 @@
-# React + TypeScript + Vite
+COMANDOS NECESSARIOS
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
+1- NO TERMINAL VOCE VAI IR ATE A PASTA RAIZ PROVABUSSOLACRUD, EM SEGUIDA IRÁ ATE O DIRETORIO FRONTEND (" cd .\frontend\ ")
+2- EM SEGUIDA MANDE PARA O TERMINAL ("NPM RUN DEV") ISSO PARA O FRONT
+3- PARA RODAR O BACKEND ("CD .\backend\)
+4- PARA ENTRAR NO BANCO EM MEMÓRIA (DECIDI USAR BANCO EM MEMÓRIA POR NÃO TER EXPERIENCIA GARANTIDA PRA PROVA COM SQL) ENTRE NO NAVEGADOR E COLE
+(http://localhost:3001/imoveis)
+5- PARA ANALISAR O CODIGO DO BANCO EM MEMORIA VÁ ATE SERVER.JS E PROCURE PELA PALAVRA CTRL + F "LET IMOVEIS"
+6- USEI O PRETTIER FORMAT CODE so pra deixar masi bonito o codigo mas n interfere no que eu escrevi e so como esta justificado no codigo
+7- PARA VER O BANCO BONITO CLIQUE EM ESTILO DE FORMATAÇÂO e ja era
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
-
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```

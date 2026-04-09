@@ -1,0 +1,79 @@
+
+
+
+COMANDOS NECESSARIOS PARA VER ESSA BAGAÇA FUNCIONANDO 
+
+1- NO TERMINAL VOCE VAI IR ATE A PASTA RAIZ PROVABUSSOLACRUD, EM SEGUIDA IRÁ ATE O DIRETORIO FRONTEND (" cd .\frontend\ ")
+2- EM SEGUIDA MANDE PARA O TERMINAL ("NPM RUN DEV") ISSO PARA O FRONT
+3- PARA RODAR O BACKEND ("CD .\backend\)
+4- PARA ENTRAR NO BANCO EM MEMÓRIA (DECIDI USAR BANCO EM MEMÓRIA POR NÃO TER EXPERIENCIA GARANTIDA PRA PROVA COM SQL) ENTRE NO NAVEGADOR E COLE
+(http://localhost:3001/imoveis)
+5- PARA ANALISAR O CODIGO DO BANCO EM MEMORIA VÁ ATE SERVER.JS E PROCURE PELA PALAVRA CTRL + F "LET IMOVEIS"
+6- USEI O PRETTIER FORMAT CODE so pra deixar masi bonito o codigo mas n interfere no que eu escrevi e so como esta justificado no codigo
+7- PARA VER O BANCO BONITO CLIQUE EM ESTILO DE FORMATAÇÂO e ja era
+
+
+
+DEIXEI ANOTADO O SETUP pra nao perder tempo
+mkdir backend
+cd backend
+
+npm init -y
+
+npm install express cors
+
+
+npm install -D nodemon
+
+npm run dev
+
+backend/
+  node_modules/
+  package.json
+  server.js
+
+
+npm run dev
+
+
+http://localhost:3001/imoveis
+
+
+cd ..
+npm create vite@latest 
+
+
+cd frontend
+Instalar dependências
+npm install
+Rodar frontend
+npm run dev
+
+
+
+http://localhost:5173
+CONEXÃO FRONT + BACK
+
+
+
+
+
+Backend  porta 3001
+Frontend  porta 5173
+
+Testa:
+
+cadastrar
+listar
+editar
+excluir
+GITHUB 
+
+raiz projeto
+git init
+git add .
+git commit -m "feat: CRUD completo"
+Conectar ao repositório
+git remote add origin URL_DO_REPO
+git branch -M main
+git push -u origin main
